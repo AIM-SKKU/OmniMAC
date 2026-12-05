@@ -1,0 +1,159 @@
+{
+ "assets/InterVariable.woff2": {
+  "source": "lab template font (InterVariable.woff2)",
+  "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+  "bytes": 352240
+ },
+ "assets/Inter-LICENSE.txt": {
+  "source": "lab template font (Inter-LICENSE.txt)",
+  "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+  "bytes": 4380
+ },
+ "sources/logos/aim-mark.png": {
+  "source": "sources/logos/web/aim-mark.png",
+  "sha256": "ed53ca15497838d0da1901eda02843c7700cd8329f957d5e742f4a71d0304888",
+  "bytes": 6572,
+  "note": "official logo file, unchanged"
+ },
+ "sources/logos/aim-mark-dark.png": {
+  "source": "sources/logos/web/aim-mark-dark.png",
+  "sha256": "e8f4099f6b2c422392250b31286e9c62f04ac42fa040c68c0b3e43392ceb08cc",
+  "bytes": 3311,
+  "note": "official logo file, unchanged"
+ },
+ "assets/logos/skku-signature.svg": {
+  "source": "A-PACK page assets/logos/skku-signature.svg",
+  "sha256": "f1a945e01f0f295c30ee57dd96f0f64fcd3478f5635c0744a65a505285446dc4",
+  "bytes": 17963,
+  "note": "same file as the A-PACK page header (see assets/logos/SOURCES.md)"
+ },
+ "assets/logos/ku-logotype-en.svg": {
+  "source": "A-PACK page assets/logos/ku-logotype-en.svg",
+  "sha256": "515c9c1f1b08ff4575e790c50ec38b9448df360946699b161b44339009993ed7",
+  "bytes": 101901,
+  "note": "same file as the A-PACK page header (see assets/logos/SOURCES.md)"
+ },
+ "assets/logos/SOURCES.md": {
+  "source": "A-PACK page assets/logos/SOURCES.md",
+  "sha256": "ee8e799caed27f7dd0b7e9dfb93aed39bcc3b133546e899ad540579609d19e17",
+  "bytes": 892,
+  "note": "same file as the A-PACK page header (see assets/logos/SOURCES.md)"
+ },
+ "assets/figures/fig3-overview.webp": {
+  "source": "assets_build/paper/Fig3_Overall_Framework.webp",
+  "sha256": "ac7f44e70d537191648645fc4e9f29db26f7d2a8dfe9a634f9806678e9899aa7",
+  "bytes": 182982,
+  "note": "Fig. 3 unchanged"
+ },
+ "assets/figures/fig2-motivation.webp": {
+  "source": "assets_build/paper/Fig2_a.webp + assets_build/paper/Fig2_b.webp + assets_build/paper/Fig2_c.webp + assets_build/paper/Fig2_d.webp",
+  "sha256": "ab0fe7ddd06419ede1ac7dffa8b09fecb0246b6edc0997b5673871097af2b042",
+  "bytes": 117098,
+  "note": "Fig. 2(a)–(d) at the paper's subfigure widths with their printed sub-captions"
+ },
+ "assets/figures/fig2-motivation-narrow.webp": {
+  "source": "assets_build/paper/Fig2_a.webp + assets_build/paper/Fig2_b.webp + assets_build/paper/Fig2_c.webp + assets_build/paper/Fig2_d.webp",
+  "sha256": "58274796dce79f8bb15ecbdbce7d9b132c2c5758c5862f910b96c09b6b38eebc",
+  "bytes": 121070,
+  "note": "mobile layout: (a)–(c) in one row, (d) below; panels unchanged"
+ },
+ "assets/figures/charts/long.webp": {
+  "source": "assets_build/charts/long.webp",
+  "sha256": "b95e2f975ecd35eb2ee264bfbb763ab2b45329b23fe89efa760fc200f56d83a4",
+  "bytes": 15770,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/figures/charts/long-dark.webp": {
+  "source": "assets_build/charts/long-dark.webp",
+  "sha256": "30845c1c501b283f3e0acb1087fd811206e85c8829425942fea93c01f3b12f7a",
+  "bytes": 15822,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/figures/charts/long-narrow.webp": {
+  "source": "assets_build/charts/long-narrow.webp",
+  "sha256": "f0004299dc839abf936fb238e0c5e963e7917e725617a9828256ad2b9cf480ce",
+  "bytes": 18176,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/figures/charts/long-narrow-dark.webp": {
+  "source": "assets_build/charts/long-narrow-dark.webp",
+  "sha256": "5b6af9b59d80a21368cf5d420a7c5fd4fb86e189a35d1cf2b125026d4867ac54",
+  "bytes": 17996,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/figures/charts/distance.webp": {
+  "source": "assets_build/charts/distance.webp",
+  "sha256": "1d462035c14e76bf580551bedf6745cdaa6e24bf06b6bd121e8b57a4761f1aeb",
+  "bytes": 21760,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/figures/charts/distance-dark.webp": {
+  "source": "assets_build/charts/distance-dark.webp",
+  "sha256": "522627d59795265ba646250c582b64661c2eb660f32c2ae38f05fc67237b0f40",
+  "bytes": 21766,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/figures/charts/distance-narrow.webp": {
+  "source": "assets_build/charts/distance-narrow.webp",
+  "sha256": "11b4bfcd21f5d72a870e64cbcf5934d080a8f24e818f7c983b874c151c08db11",
+  "bytes": 19778,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/figures/charts/distance-narrow-dark.webp": {
+  "source": "assets_build/charts/distance-narrow-dark.webp",
+  "sha256": "fb36d7f583e82920bda83ed36d466fcf2e567179502cc1ed84977b5a51ae39b1",
+  "bytes": 19700,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/figures/charts/cost.webp": {
+  "source": "assets_build/charts/cost.webp",
+  "sha256": "e7f5f59fe4cbdae206fcd431b3759feca27fa9da7a0ba24de21584c5b123edbb",
+  "bytes": 15694,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/figures/charts/cost-dark.webp": {
+  "source": "assets_build/charts/cost-dark.webp",
+  "sha256": "d2c4aaa9aceed8ad23851eee9bda8ff2d1dddce2fccb9b230035b6f11201430c",
+  "bytes": 15690,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/figures/charts/cost-narrow.webp": {
+  "source": "assets_build/charts/cost-narrow.webp",
+  "sha256": "2ab1f7ed87c79c43224552f77925195f6b8b6e9ec0b9a7bc180df7941b5e9f2f",
+  "bytes": 15586,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/figures/charts/cost-narrow-dark.webp": {
+  "source": "assets_build/charts/cost-narrow-dark.webp",
+  "sha256": "d8866285c75c9244461b2452338cd37747fd83025d7653d0c5fdc7e4dfb5eace",
+  "bytes": 15626,
+  "note": "results chart (chart agent), unchanged"
+ },
+ "assets/videos/overview.mp4": {
+  "source": "videos/out/overview.mp4",
+  "sha256": "04c7e693a2db76ea3ac32f0a4c01a71986bb94d6c4a1d3a695618f95215d4ca8",
+  "bytes": 13825115
+ },
+ "assets/videos/overview_poster.webp": {
+  "source": "videos/out/overview_poster.webp",
+  "sha256": "a07885a9ea027fcce4c96a28203bbc1651aece22f644feae5b2b2eee2e863c55",
+  "bytes": 37254
+ },
+ "assets/videos/overview_chapters.vtt": {
+  "source": "videos/out/overview_chapters.vtt",
+  "sha256": "2c0f5c1fab8945e73a27a57cb7f950f0d6d9e99b1eb795a304be45b744eae64a",
+  "bytes": 170
+ },
+ "assets/og-image.png": {
+  "source": "hero_illus/hero-illus-omnimac-wide-light.webp",
+  "sha256": "0a132a64891e529e328b438e8b5f8eecac39eadb345380cf8b5ecd937454c585",
+  "bytes": 243561,
+  "note": "1200x630 Open Graph card: wide light illustration padded on white"
+ },
+ "assets/icons/page-icons.js": {
+  "source": "icons/sprite.svg",
+  "sha256": "c56ba54283115e801b46b71230e558189896f830843d6a6d905e5feb96808ecb",
+  "bytes": 8502,
+  "note": "19 icons"
+ }
+}
