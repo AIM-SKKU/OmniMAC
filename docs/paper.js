@@ -35,9 +35,9 @@ window.PAPER = {
   ],
   affiliations: ["Department of Immersive Media Engineering, Sungkyunkwan University", "School of Electrical Engineering, Korea University", "Department of Applied Artificial Intelligence, Sungkyunkwan University"],
   venue: VENUE,
-  // Buttons without a URL show a disabled "Soon" pill. Fill in url when the arXiv page / code repository exist.
+  // Resources with a pendingLabel stay disabled until a URL is available.
   resources: [
-    { label: "arXiv", icon: "paper", url: "", pendingLabel: "Soon", primary: true },
+    { label: "arXiv", icon: "paper", url: "https://arxiv.org/abs/2612.19130", primary: true },
     { label: "Code", icon: "code", url: "", pendingLabel: "Soon" }
   ],
   credits: [
